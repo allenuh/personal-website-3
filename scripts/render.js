@@ -14,13 +14,20 @@ const experience = () => `
       </li>`).join('')}
   </ol>`;
 
+// A project with a `play` link opens that from its name, and offers both links below.
+const actions = (p) => p.play ? `
+        <p class="proj-links">
+          <a class="proj-play" href="${p.play}">Play Game</a>
+          <a href="${p.href}">View Source</a>
+        </p>` : '';
+
 const projects = () => `
   <ul class="proj">
     ${PROJECTS.map((p) => `
       <li>
-        <a class="proj-name" href="${p.href}">${p.name} <span aria-hidden="true">&#8599;</span></a>
+        <a class="proj-name" href="${p.play ?? p.href}">${p.name}</a>
         <ul class="tags">${p.tech.map((t) => `<li>${t}</li>`).join('')}</ul>
-        <p class="proj-what">${p.what}</p>
+        <p class="proj-what">${p.what}</p>${actions(p)}
       </li>`).join('')}
   </ul>`;
 
