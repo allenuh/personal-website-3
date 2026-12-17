@@ -170,9 +170,23 @@ h2 {
   text-decoration: none;
 }
 
-.proj-name span {
-  color: var(--faint);
-  font-size: 0.85em;
+/* play and source links, play first and brightest */
+.proj-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 16px;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.proj-links .proj-play {
+  color: var(--ink);
+  text-decoration-color: var(--accent);
+}
+
+.proj-links .proj-play:hover {
+  color: var(--accent);
 }
 
 /* tech as a quiet line of words */

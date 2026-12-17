@@ -28,6 +28,7 @@ export const PROJECTS = [
     what: 'Asymmetrical online multiplayer browser game built on an authoritative Node.js server.',
     tech: ['TypeScript', 'three.js', 'Node.js', 'GLSL', 'WebSockets'],
     href: 'https://github.com/allenuh/midnight-masquerade',
+    play: 'https://play.allenliu.ca',
   },
   {
     name: 'shrike',
